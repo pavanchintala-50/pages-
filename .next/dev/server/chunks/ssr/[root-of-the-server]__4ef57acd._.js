@@ -18,7 +18,6 @@ __turbopack_context__.s([
 ]);
 var __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/OneDrive/Desktop/next/index.html/node_modules/next/dist/server/route-modules/app-page/vendored/rsc/react-jsx-dev-runtime.js [app-rsc] (ecmascript)");
 ;
-;
 function EditProfile() {
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
         className: "app-container",
@@ -41,25 +40,25 @@ function EditProfile() {
                                     d: "M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"
                                 }, void 0, false, {
                                     fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                    lineNumber: 10,
+                                    lineNumber: 9,
                                     columnNumber: 144
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("polyline", {
                                     points: "9 22 9 12 15 12 15 22"
                                 }, void 0, false, {
                                     fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                    lineNumber: 10,
+                                    lineNumber: 9,
                                     columnNumber: 203
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                            lineNumber: 10,
+                            lineNumber: 9,
                             columnNumber: 21
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                        lineNumber: 9,
+                        lineNumber: 8,
                         columnNumber: 17
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -82,7 +81,7 @@ function EditProfile() {
                                     ry: "2"
                                 }, void 0, false, {
                                     fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                    lineNumber: 13,
+                                    lineNumber: 12,
                                     columnNumber: 144
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("line", {
@@ -92,7 +91,7 @@ function EditProfile() {
                                     y2: "6"
                                 }, void 0, false, {
                                     fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                    lineNumber: 13,
+                                    lineNumber: 12,
                                     columnNumber: 201
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("line", {
@@ -102,7 +101,7 @@ function EditProfile() {
                                     y2: "6"
                                 }, void 0, false, {
                                     fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                    lineNumber: 13,
+                                    lineNumber: 12,
                                     columnNumber: 239
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("line", {
@@ -112,18 +111,18 @@ function EditProfile() {
                                     y2: "10"
                                 }, void 0, false, {
                                     fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                    lineNumber: 13,
+                                    lineNumber: 12,
                                     columnNumber: 275
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                            lineNumber: 13,
+                            lineNumber: 12,
                             columnNumber: 21
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                        lineNumber: 12,
+                        lineNumber: 11,
                         columnNumber: 17
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -143,25 +142,25 @@ function EditProfile() {
                                     r: "10"
                                 }, void 0, false, {
                                     fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                    lineNumber: 16,
+                                    lineNumber: 15,
                                     columnNumber: 144
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("polyline", {
                                     points: "12 6 12 12 16 14"
                                 }, void 0, false, {
                                     fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                    lineNumber: 16,
+                                    lineNumber: 15,
                                     columnNumber: 177
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                            lineNumber: 16,
+                            lineNumber: 15,
                             columnNumber: 21
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                        lineNumber: 15,
+                        lineNumber: 14,
                         columnNumber: 17
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -179,7 +178,7 @@ function EditProfile() {
                                     d: "M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"
                                 }, void 0, false, {
                                     fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                    lineNumber: 19,
+                                    lineNumber: 18,
                                     columnNumber: 144
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
@@ -188,32 +187,32 @@ function EditProfile() {
                                     r: "4"
                                 }, void 0, false, {
                                     fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                    lineNumber: 19,
+                                    lineNumber: 18,
                                     columnNumber: 198
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
                                     d: "M23 21v-2a4 4 0 0 0-3-3.87"
                                 }, void 0, false, {
                                     fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                    lineNumber: 19,
+                                    lineNumber: 18,
                                     columnNumber: 228
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
                                     d: "M16 3.13a4 4 0 0 1 0 7.75"
                                 }, void 0, false, {
                                     fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                    lineNumber: 19,
+                                    lineNumber: 18,
                                     columnNumber: 267
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                            lineNumber: 19,
+                            lineNumber: 18,
                             columnNumber: 21
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                        lineNumber: 18,
+                        lineNumber: 17,
                         columnNumber: 17
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -234,7 +233,7 @@ function EditProfile() {
                                     y2: "6"
                                 }, void 0, false, {
                                     fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                    lineNumber: 22,
+                                    lineNumber: 21,
                                     columnNumber: 144
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("line", {
@@ -244,7 +243,7 @@ function EditProfile() {
                                     y2: "12"
                                 }, void 0, false, {
                                     fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                    lineNumber: 22,
+                                    lineNumber: 21,
                                     columnNumber: 181
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("line", {
@@ -254,7 +253,7 @@ function EditProfile() {
                                     y2: "18"
                                 }, void 0, false, {
                                     fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                    lineNumber: 22,
+                                    lineNumber: 21,
                                     columnNumber: 220
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("line", {
@@ -264,7 +263,7 @@ function EditProfile() {
                                     y2: "6"
                                 }, void 0, false, {
                                     fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                    lineNumber: 22,
+                                    lineNumber: 21,
                                     columnNumber: 259
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("line", {
@@ -274,7 +273,7 @@ function EditProfile() {
                                     y2: "12"
                                 }, void 0, false, {
                                     fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                    lineNumber: 22,
+                                    lineNumber: 21,
                                     columnNumber: 298
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("line", {
@@ -284,18 +283,18 @@ function EditProfile() {
                                     y2: "18"
                                 }, void 0, false, {
                                     fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                    lineNumber: 22,
+                                    lineNumber: 21,
                                     columnNumber: 339
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                            lineNumber: 22,
+                            lineNumber: 21,
                             columnNumber: 21
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                        lineNumber: 21,
+                        lineNumber: 20,
                         columnNumber: 17
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -313,25 +312,25 @@ function EditProfile() {
                                     d: "M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
                                 }, void 0, false, {
                                     fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                    lineNumber: 25,
+                                    lineNumber: 24,
                                     columnNumber: 144
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("polyline", {
                                     points: "14 2 14 8 20 8"
                                 }, void 0, false, {
                                     fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                    lineNumber: 25,
+                                    lineNumber: 24,
                                     columnNumber: 215
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                            lineNumber: 25,
+                            lineNumber: 24,
                             columnNumber: 21
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                        lineNumber: 24,
+                        lineNumber: 23,
                         columnNumber: 17
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -352,7 +351,7 @@ function EditProfile() {
                                             d: "M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"
                                         }, void 0, false, {
                                             fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                            lineNumber: 29,
+                                            lineNumber: 28,
                                             columnNumber: 148
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
@@ -361,18 +360,18 @@ function EditProfile() {
                                             r: "4"
                                         }, void 0, false, {
                                             fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                            lineNumber: 29,
+                                            lineNumber: 28,
                                             columnNumber: 202
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                    lineNumber: 29,
+                                    lineNumber: 28,
                                     columnNumber: 25
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                lineNumber: 28,
+                                lineNumber: 27,
                                 columnNumber: 21
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -392,37 +391,37 @@ function EditProfile() {
                                             r: "3"
                                         }, void 0, false, {
                                             fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                            lineNumber: 32,
+                                            lineNumber: 31,
                                             columnNumber: 148
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
                                             d: "M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"
                                         }, void 0, false, {
                                             fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                            lineNumber: 32,
+                                            lineNumber: 31,
                                             columnNumber: 180
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                    lineNumber: 32,
+                                    lineNumber: 31,
                                     columnNumber: 25
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                lineNumber: 31,
+                                lineNumber: 30,
                                 columnNumber: 21
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                        lineNumber: 27,
+                        lineNumber: 26,
                         columnNumber: 17
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                lineNumber: 8,
+                lineNumber: 7,
                 columnNumber: 13
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("main", {
@@ -443,7 +442,7 @@ function EditProfile() {
                                             fill: "#2563EB"
                                         }, void 0, false, {
                                             fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                            lineNumber: 42,
+                                            lineNumber: 41,
                                             columnNumber: 29
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
@@ -454,18 +453,18 @@ function EditProfile() {
                                             strokeWidth: "2.5"
                                         }, void 0, false, {
                                             fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                            lineNumber: 43,
+                                            lineNumber: 42,
                                             columnNumber: 29
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                    lineNumber: 41,
+                                    lineNumber: 40,
                                     columnNumber: 25
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                lineNumber: 40,
+                                lineNumber: 39,
                                 columnNumber: 21
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -488,7 +487,7 @@ function EditProfile() {
                                                     r: "8"
                                                 }, void 0, false, {
                                                     fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                    lineNumber: 48,
+                                                    lineNumber: 47,
                                                     columnNumber: 152
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("line", {
@@ -498,18 +497,18 @@ function EditProfile() {
                                                     y2: "16.65"
                                                 }, void 0, false, {
                                                     fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                    lineNumber: 48,
+                                                    lineNumber: 47,
                                                     columnNumber: 184
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                            lineNumber: 48,
+                                            lineNumber: 47,
                                             columnNumber: 29
                                         }, this)
                                     }, void 0, false, {
                                         fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                        lineNumber: 47,
+                                        lineNumber: 46,
                                         columnNumber: 25
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -517,13 +516,13 @@ function EditProfile() {
                                         placeholder: "Search"
                                     }, void 0, false, {
                                         fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                        lineNumber: 50,
+                                        lineNumber: 49,
                                         columnNumber: 25
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                lineNumber: 46,
+                                lineNumber: 45,
                                 columnNumber: 21
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -542,20 +541,20 @@ function EditProfile() {
                                                 d: "M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"
                                             }, void 0, false, {
                                                 fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                lineNumber: 53,
+                                                lineNumber: 52,
                                                 columnNumber: 148
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
                                                 d: "M13.73 21a2 2 0 0 1-3.46 0"
                                             }, void 0, false, {
                                                 fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                lineNumber: 53,
+                                                lineNumber: 52,
                                                 columnNumber: 204
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                        lineNumber: 53,
+                                        lineNumber: 52,
                                         columnNumber: 25
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -569,7 +568,7 @@ function EditProfile() {
                                                 }
                                             }, void 0, false, {
                                                 fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                lineNumber: 55,
+                                                lineNumber: 54,
                                                 columnNumber: 29
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -580,7 +579,7 @@ function EditProfile() {
                                                 }
                                             }, void 0, false, {
                                                 fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                lineNumber: 56,
+                                                lineNumber: 55,
                                                 columnNumber: 29
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -591,7 +590,7 @@ function EditProfile() {
                                                 }
                                             }, void 0, false, {
                                                 fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                lineNumber: 57,
+                                                lineNumber: 56,
                                                 columnNumber: 29
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -602,7 +601,7 @@ function EditProfile() {
                                                 }
                                             }, void 0, false, {
                                                 fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                lineNumber: 58,
+                                                lineNumber: 57,
                                                 columnNumber: 29
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -613,7 +612,7 @@ function EditProfile() {
                                                 }
                                             }, void 0, false, {
                                                 fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                lineNumber: 59,
+                                                lineNumber: 58,
                                                 columnNumber: 29
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -624,7 +623,7 @@ function EditProfile() {
                                                 }
                                             }, void 0, false, {
                                                 fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                lineNumber: 60,
+                                                lineNumber: 59,
                                                 columnNumber: 29
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -635,25 +634,25 @@ function EditProfile() {
                                                 }
                                             }, void 0, false, {
                                                 fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                lineNumber: 61,
+                                                lineNumber: 60,
                                                 columnNumber: 29
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                        lineNumber: 54,
+                                        lineNumber: 53,
                                         columnNumber: 25
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                lineNumber: 52,
+                                lineNumber: 51,
                                 columnNumber: 21
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                        lineNumber: 39,
+                        lineNumber: 38,
                         columnNumber: 17
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -666,20 +665,20 @@ function EditProfile() {
                                         children: "Edit Your Profile"
                                     }, void 0, false, {
                                         fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                        lineNumber: 68,
+                                        lineNumber: 67,
                                         columnNumber: 25
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                         children: "Update your Professional Brand and personal details."
                                     }, void 0, false, {
                                         fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                        lineNumber: 69,
+                                        lineNumber: 68,
                                         columnNumber: 25
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                lineNumber: 67,
+                                lineNumber: 66,
                                 columnNumber: 21
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -698,33 +697,33 @@ function EditProfile() {
                                                 d: "M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"
                                             }, void 0, false, {
                                                 fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                lineNumber: 72,
+                                                lineNumber: 71,
                                                 columnNumber: 148
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
                                                 d: "M18.5 2.5a2.121 2.121 0 1 1 3 3L12 15l-4 1 1-4 9.5-9.5z"
                                             }, void 0, false, {
                                                 fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                lineNumber: 72,
+                                                lineNumber: 71,
                                                 columnNumber: 219
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                        lineNumber: 72,
+                                        lineNumber: 71,
                                         columnNumber: 25
                                     }, this),
                                     "Edit Cover"
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                lineNumber: 71,
+                                lineNumber: 70,
                                 columnNumber: 21
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                        lineNumber: 66,
+                        lineNumber: 65,
                         columnNumber: 17
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -750,12 +749,12 @@ function EditProfile() {
                                                         alt: "Profile"
                                                     }, void 0, false, {
                                                         fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                        lineNumber: 82,
+                                                        lineNumber: 81,
                                                         columnNumber: 37
                                                     }, this)
                                                 }, void 0, false, {
                                                     fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                    lineNumber: 81,
+                                                    lineNumber: 80,
                                                     columnNumber: 33
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -768,7 +767,7 @@ function EditProfile() {
                                                                     children: "User Name"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                                    lineNumber: 86,
+                                                                    lineNumber: 85,
                                                                     columnNumber: 41
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -779,7 +778,7 @@ function EditProfile() {
                                                                             defaultValue: "sarah jenkins"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                                            lineNumber: 88,
+                                                                            lineNumber: 87,
                                                                             columnNumber: 45
                                                                         }, this),
                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -797,37 +796,37 @@ function EditProfile() {
                                                                                         d: "M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"
                                                                                     }, void 0, false, {
                                                                                         fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                                                        lineNumber: 89,
+                                                                                        lineNumber: 88,
                                                                                         columnNumber: 196
                                                                                     }, this),
                                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
                                                                                         d: "M18.5 2.5a2.121 2.121 0 1 1 3 3L12 15l-4 1 1-4 9.5-9.5z"
                                                                                     }, void 0, false, {
                                                                                         fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                                                        lineNumber: 89,
+                                                                                        lineNumber: 88,
                                                                                         columnNumber: 267
                                                                                     }, this)
                                                                                 ]
                                                                             }, void 0, true, {
                                                                                 fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                                                lineNumber: 89,
+                                                                                lineNumber: 88,
                                                                                 columnNumber: 73
                                                                             }, this)
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                                            lineNumber: 89,
+                                                                            lineNumber: 88,
                                                                             columnNumber: 45
                                                                         }, this)
                                                                     ]
                                                                 }, void 0, true, {
                                                                     fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                                    lineNumber: 87,
+                                                                    lineNumber: 86,
                                                                     columnNumber: 41
                                                                 }, this)
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                            lineNumber: 85,
+                                                            lineNumber: 84,
                                                             columnNumber: 37
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -837,7 +836,7 @@ function EditProfile() {
                                                                     children: "Email Id"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                                    lineNumber: 93,
+                                                                    lineNumber: 92,
                                                                     columnNumber: 41
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -848,7 +847,7 @@ function EditProfile() {
                                                                             defaultValue: "sarahjenkins2211@gmail.com"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                                            lineNumber: 95,
+                                                                            lineNumber: 94,
                                                                             columnNumber: 45
                                                                         }, this),
                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -866,37 +865,37 @@ function EditProfile() {
                                                                                         d: "M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"
                                                                                     }, void 0, false, {
                                                                                         fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                                                        lineNumber: 96,
+                                                                                        lineNumber: 95,
                                                                                         columnNumber: 196
                                                                                     }, this),
                                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
                                                                                         d: "M18.5 2.5a2.121 2.121 0 1 1 3 3L12 15l-4 1 1-4 9.5-9.5z"
                                                                                     }, void 0, false, {
                                                                                         fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                                                        lineNumber: 96,
+                                                                                        lineNumber: 95,
                                                                                         columnNumber: 267
                                                                                     }, this)
                                                                                 ]
                                                                             }, void 0, true, {
                                                                                 fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                                                lineNumber: 96,
+                                                                                lineNumber: 95,
                                                                                 columnNumber: 73
                                                                             }, this)
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                                            lineNumber: 96,
+                                                                            lineNumber: 95,
                                                                             columnNumber: 45
                                                                         }, this)
                                                                     ]
                                                                 }, void 0, true, {
                                                                     fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                                    lineNumber: 94,
+                                                                    lineNumber: 93,
                                                                     columnNumber: 41
                                                                 }, this)
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                            lineNumber: 92,
+                                                            lineNumber: 91,
                                                             columnNumber: 37
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -906,7 +905,7 @@ function EditProfile() {
                                                                     children: "Role"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                                    lineNumber: 100,
+                                                                    lineNumber: 99,
                                                                     columnNumber: 41
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -917,7 +916,7 @@ function EditProfile() {
                                                                             defaultValue: "EMP-101234"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                                            lineNumber: 102,
+                                                                            lineNumber: 101,
                                                                             columnNumber: 45
                                                                         }, this),
                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -935,37 +934,37 @@ function EditProfile() {
                                                                                         d: "M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"
                                                                                     }, void 0, false, {
                                                                                         fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                                                        lineNumber: 103,
+                                                                                        lineNumber: 102,
                                                                                         columnNumber: 196
                                                                                     }, this),
                                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
                                                                                         d: "M18.5 2.5a2.121 2.121 0 1 1 3 3L12 15l-4 1 1-4 9.5-9.5z"
                                                                                     }, void 0, false, {
                                                                                         fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                                                        lineNumber: 103,
+                                                                                        lineNumber: 102,
                                                                                         columnNumber: 267
                                                                                     }, this)
                                                                                 ]
                                                                             }, void 0, true, {
                                                                                 fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                                                lineNumber: 103,
+                                                                                lineNumber: 102,
                                                                                 columnNumber: 73
                                                                             }, this)
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                                            lineNumber: 103,
+                                                                            lineNumber: 102,
                                                                             columnNumber: 45
                                                                         }, this)
                                                                     ]
                                                                 }, void 0, true, {
                                                                     fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                                    lineNumber: 101,
+                                                                    lineNumber: 100,
                                                                     columnNumber: 41
                                                                 }, this)
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                            lineNumber: 99,
+                                                            lineNumber: 98,
                                                             columnNumber: 37
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -975,7 +974,7 @@ function EditProfile() {
                                                                     children: "Position"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                                    lineNumber: 107,
+                                                                    lineNumber: 106,
                                                                     columnNumber: 41
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -986,7 +985,7 @@ function EditProfile() {
                                                                             defaultValue: "EMP-101134"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                                            lineNumber: 109,
+                                                                            lineNumber: 108,
                                                                             columnNumber: 45
                                                                         }, this),
                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -1004,54 +1003,54 @@ function EditProfile() {
                                                                                         d: "M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"
                                                                                     }, void 0, false, {
                                                                                         fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                                                        lineNumber: 110,
+                                                                                        lineNumber: 109,
                                                                                         columnNumber: 196
                                                                                     }, this),
                                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
                                                                                         d: "M18.5 2.5a2.121 2.121 0 1 1 3 3L12 15l-4 1 1-4 9.5-9.5z"
                                                                                     }, void 0, false, {
                                                                                         fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                                                        lineNumber: 110,
+                                                                                        lineNumber: 109,
                                                                                         columnNumber: 267
                                                                                     }, this)
                                                                                 ]
                                                                             }, void 0, true, {
                                                                                 fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                                                lineNumber: 110,
+                                                                                lineNumber: 109,
                                                                                 columnNumber: 73
                                                                             }, this)
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                                            lineNumber: 110,
+                                                                            lineNumber: 109,
                                                                             columnNumber: 45
                                                                         }, this)
                                                                     ]
                                                                 }, void 0, true, {
                                                                     fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                                    lineNumber: 108,
+                                                                    lineNumber: 107,
                                                                     columnNumber: 41
                                                                 }, this)
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                            lineNumber: 106,
+                                                            lineNumber: 105,
                                                             columnNumber: 37
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                    lineNumber: 84,
+                                                    lineNumber: 83,
                                                     columnNumber: 33
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                            lineNumber: 80,
+                                            lineNumber: 79,
                                             columnNumber: 29
                                         }, this)
                                     }, void 0, false, {
                                         fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                        lineNumber: 79,
+                                        lineNumber: 78,
                                         columnNumber: 25
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1072,12 +1071,12 @@ function EditProfile() {
                                                             d: "M12 3l1.912 4.912L19 10l-5.088 1.912L12 17l-1.912-5.088L5 10l5.088-1.912L12 3z"
                                                         }, void 0, false, {
                                                             fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                            lineNumber: 119,
+                                                            lineNumber: 118,
                                                             columnNumber: 156
                                                         }, this)
                                                     }, void 0, false, {
                                                         fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                        lineNumber: 119,
+                                                        lineNumber: 118,
                                                         columnNumber: 33
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
@@ -1088,13 +1087,13 @@ function EditProfile() {
                                                         children: "About Me"
                                                     }, void 0, false, {
                                                         fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                        lineNumber: 120,
+                                                        lineNumber: 119,
                                                         columnNumber: 33
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                lineNumber: 118,
+                                                lineNumber: 117,
                                                 columnNumber: 29
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1105,25 +1104,25 @@ function EditProfile() {
                                                         className: "decor-lines"
                                                     }, void 0, false, {
                                                         fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                        lineNumber: 124,
+                                                        lineNumber: 123,
                                                         columnNumber: 33
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                lineNumber: 122,
+                                                lineNumber: 121,
                                                 columnNumber: 29
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                        lineNumber: 117,
+                                        lineNumber: 116,
                                         columnNumber: 25
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                lineNumber: 78,
+                                lineNumber: 77,
                                 columnNumber: 21
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1146,7 +1145,7 @@ function EditProfile() {
                                                         children: "Employee ID"
                                                     }, void 0, false, {
                                                         fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                        lineNumber: 132,
+                                                        lineNumber: 131,
                                                         columnNumber: 33
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1166,32 +1165,32 @@ function EditProfile() {
                                                                         d: "M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                                        lineNumber: 135,
+                                                                        lineNumber: 134,
                                                                         columnNumber: 160
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
                                                                         d: "M18.5 2.5a2.121 2.121 0 1 1 3 3L12 15l-4 1 1-4 9.5-9.5z"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                                        lineNumber: 135,
+                                                                        lineNumber: 134,
                                                                         columnNumber: 231
                                                                     }, this)
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                                lineNumber: 135,
+                                                                lineNumber: 134,
                                                                 columnNumber: 37
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                        lineNumber: 133,
+                                                        lineNumber: 132,
                                                         columnNumber: 33
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                lineNumber: 131,
+                                                lineNumber: 130,
                                                 columnNumber: 29
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1208,7 +1207,7 @@ function EditProfile() {
                                                         children: "Location"
                                                     }, void 0, false, {
                                                         fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                        lineNumber: 139,
+                                                        lineNumber: 138,
                                                         columnNumber: 33
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1227,24 +1226,24 @@ function EditProfile() {
                                                                     points: "6 9 12 15 18 9"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                                    lineNumber: 142,
+                                                                    lineNumber: 141,
                                                                     columnNumber: 160
                                                                 }, this)
                                                             }, void 0, false, {
                                                                 fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                                lineNumber: 142,
+                                                                lineNumber: 141,
                                                                 columnNumber: 37
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                        lineNumber: 140,
+                                                        lineNumber: 139,
                                                         columnNumber: 33
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                lineNumber: 138,
+                                                lineNumber: 137,
                                                 columnNumber: 29
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1261,7 +1260,7 @@ function EditProfile() {
                                                         children: "Date Of the Birth"
                                                     }, void 0, false, {
                                                         fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                        lineNumber: 146,
+                                                        lineNumber: 145,
                                                         columnNumber: 33
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1281,32 +1280,32 @@ function EditProfile() {
                                                                         d: "M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                                        lineNumber: 149,
+                                                                        lineNumber: 148,
                                                                         columnNumber: 160
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
                                                                         d: "M18.5 2.5a2.121 2.121 0 1 1 3 3L12 15l-4 1 1-4 9.5-9.5z"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                                        lineNumber: 149,
+                                                                        lineNumber: 148,
                                                                         columnNumber: 231
                                                                     }, this)
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                                lineNumber: 149,
+                                                                lineNumber: 148,
                                                                 columnNumber: 37
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                        lineNumber: 147,
+                                                        lineNumber: 146,
                                                         columnNumber: 33
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                lineNumber: 145,
+                                                lineNumber: 144,
                                                 columnNumber: 29
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1320,7 +1319,7 @@ function EditProfile() {
                                                         children: "Join Date"
                                                     }, void 0, false, {
                                                         fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                        lineNumber: 153,
+                                                        lineNumber: 152,
                                                         columnNumber: 33
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1340,38 +1339,38 @@ function EditProfile() {
                                                                         d: "M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                                        lineNumber: 156,
+                                                                        lineNumber: 155,
                                                                         columnNumber: 160
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
                                                                         d: "M18.5 2.5a2.121 2.121 0 1 1 3 3L12 15l-4 1 1-4 9.5-9.5z"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                                        lineNumber: 156,
+                                                                        lineNumber: 155,
                                                                         columnNumber: 231
                                                                     }, this)
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                                lineNumber: 156,
+                                                                lineNumber: 155,
                                                                 columnNumber: 37
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                        lineNumber: 154,
+                                                        lineNumber: 153,
                                                         columnNumber: 33
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                lineNumber: 152,
+                                                lineNumber: 151,
                                                 columnNumber: 29
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                        lineNumber: 130,
+                                        lineNumber: 129,
                                         columnNumber: 25
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1387,7 +1386,7 @@ function EditProfile() {
                                                 children: "Social links"
                                             }, void 0, false, {
                                                 fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                lineNumber: 162,
+                                                lineNumber: 161,
                                                 columnNumber: 29
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1408,7 +1407,7 @@ function EditProfile() {
                                                                 r: "10"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                                lineNumber: 164,
+                                                                lineNumber: 163,
                                                                 columnNumber: 156
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("line", {
@@ -1418,27 +1417,27 @@ function EditProfile() {
                                                                 y2: "12"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                                lineNumber: 164,
+                                                                lineNumber: 163,
                                                                 columnNumber: 189
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
                                                                 d: "M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                                lineNumber: 164,
+                                                                lineNumber: 163,
                                                                 columnNumber: 228
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                        lineNumber: 164,
+                                                        lineNumber: 163,
                                                         columnNumber: 33
                                                     }, this),
                                                     "  http://wersifmscofnsghjjut/.com"
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                lineNumber: 163,
+                                                lineNumber: 162,
                                                 columnNumber: 29
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1457,7 +1456,7 @@ function EditProfile() {
                                                                 d: "M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                                lineNumber: 168,
+                                                                lineNumber: 167,
                                                                 columnNumber: 156
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("rect", {
@@ -1467,7 +1466,7 @@ function EditProfile() {
                                                                 height: "12"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                                lineNumber: 168,
+                                                                lineNumber: 167,
                                                                 columnNumber: 247
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
@@ -1476,20 +1475,20 @@ function EditProfile() {
                                                                 r: "2"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                                lineNumber: 168,
+                                                                lineNumber: 167,
                                                                 columnNumber: 289
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                        lineNumber: 168,
+                                                        lineNumber: 167,
                                                         columnNumber: 33
                                                     }, this),
                                                     "  http://wersifmscofnsghjjut/.com"
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                lineNumber: 167,
+                                                lineNumber: 166,
                                                 columnNumber: 29
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1507,19 +1506,19 @@ function EditProfile() {
                                                             d: "M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"
                                                         }, void 0, false, {
                                                             fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                            lineNumber: 172,
+                                                            lineNumber: 171,
                                                             columnNumber: 156
                                                         }, this)
                                                     }, void 0, false, {
                                                         fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                        lineNumber: 172,
+                                                        lineNumber: 171,
                                                         columnNumber: 33
                                                     }, this),
                                                     "  http://wersifmscofnsghjjut/.com"
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                lineNumber: 171,
+                                                lineNumber: 170,
                                                 columnNumber: 29
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1543,14 +1542,14 @@ function EditProfile() {
                                                                 ry: "5"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                                lineNumber: 176,
+                                                                lineNumber: 175,
                                                                 columnNumber: 156
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
                                                                 d: "M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                                lineNumber: 176,
+                                                                lineNumber: 175,
                                                                 columnNumber: 213
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$OneDrive$2f$Desktop$2f$next$2f$index$2e$html$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("line", {
@@ -1560,50 +1559,50 @@ function EditProfile() {
                                                                 y2: "6.5"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                                lineNumber: 176,
+                                                                lineNumber: 175,
                                                                 columnNumber: 273
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                        lineNumber: 176,
+                                                        lineNumber: 175,
                                                         columnNumber: 33
                                                     }, this),
                                                     "  http://wersifmscofnsghjjut/.com"
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                                lineNumber: 175,
+                                                lineNumber: 174,
                                                 columnNumber: 29
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                        lineNumber: 161,
+                                        lineNumber: 160,
                                         columnNumber: 25
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                                lineNumber: 129,
+                                lineNumber: 128,
                                 columnNumber: 21
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                        lineNumber: 77,
+                        lineNumber: 76,
                         columnNumber: 17
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-                lineNumber: 38,
+                lineNumber: 37,
                 columnNumber: 13
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/OneDrive/Desktop/next/index.html/app/page.tsx",
-        lineNumber: 6,
+        lineNumber: 5,
         columnNumber: 9
     }, this);
 }
